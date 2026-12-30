@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="./assets/images/smart-tech-logo-transparent.png" />
   <title>SMART TECH — 50 Free Online Tools &amp; Digital Solutions</title>
   <meta name="description" content="All Your Digital Tools. One Smart Place. Discover 50 free browser tools for SEO, e-commerce, images, business, and web development." />
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="./assets/css/style.css" />
 </head>
 <body>
   
@@ -18,15 +19,15 @@
         <span>Your All-in-One Digital Toolkit</span>
       </div>
       <div class="top-bar-right">
-        <a href="contact.html" class="top-bar-link">
+        <a href="./contact.html" class="top-bar-link">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
           <span>Contact Us</span>
         </a>
-        <a href="index.html#how-it-works" class="top-bar-link">
+        <a href="./index.html#how-it-works" class="top-bar-link">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="m4.93 4.93 4.24 4.24"/><path d="m14.83 9.17 4.24-4.24"/><path d="m14.83 14.83 4.24 4.24"/><path d="m9.17 14.83-4.24 4.24"/></svg>
           <span>Help Center</span>
         </a>
-        <a href="index.html#faq" class="top-bar-link">
+        <a href="./index.html#faq" class="top-bar-link">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
           <span>FAQ</span>
         </a>
@@ -45,26 +46,22 @@
     </div>
   </div>
 
-  <!-- Main Sticky Header -->
+  <!-- Main Sticky Header (Single Unified Navigation Menu & Single Logo Element) -->
   <header class="main-navbar" id="main-navbar">
     <div class="container navbar-inner">
-      <a href="index.html" class="logo-link" aria-label="SMART Tech Software House Home">
-        <img src="assets/images/smart-tech-logo-transparent.png" alt="SMART Tech Software House" class="logo-light" />
-        <img src="assets/images/smart-tech-logo-dark.png" alt="SMART Tech Software House" class="logo-dark" />
+      <a href="./index.html" class="logo-link" aria-label="SMART Tech Software House Home">
+        <img src="./assets/images/smart-tech-logo-transparent.png" alt="SMART Tech Software House" data-brand-logo="true" />
       </a>
-      <nav class="nav-links" aria-label="Main Navigation">
-        <a href="index.html" class="nav-link active">Home</a><a href="tools.html" class="nav-link">Tools</a><a href="services.html" class="nav-link">Services</a><a href="blog.html" class="nav-link">Blog</a><a href="about.html" class="nav-link">About Us</a><a href="contact.html" class="nav-link">Contact Us</a>
+      <nav class="nav-links" id="main-nav" aria-label="Main Navigation">
+        <a href="./index.html" class="nav-link active">Home</a><a href="./tools.html" class="nav-link">Tools</a><a href="./services.html" class="nav-link">Services</a><a href="./blog.html" class="nav-link">Blog</a><a href="./about.html" class="nav-link">About Us</a><a href="./contact.html" class="nav-link">Contact Us</a>
       </nav>
       <div class="nav-actions">
         <button type="button" id="theme-toggle-btn" class="theme-btn" aria-label="Toggle Light/Dark Mode">
           <span>&#9790;</span>
           <span id="theme-toggle-text">Dark</span>
         </button>
-        <button type="button" id="mobile-menu-btn" class="menu-toggle-btn" aria-label="Toggle Navigation Menu">&#9776;</button>
+        <button type="button" id="mobile-menu-btn" class="menu-toggle-btn" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle Navigation Menu">&#9776;</button>
       </div>
-    </div>
-    <div class="mobile-drawer" id="mobile-drawer">
-      <a href="index.html" class="active">Home</a><a href="tools.html" class="">Tools</a><a href="services.html" class="">Services</a><a href="blog.html" class="">Blog</a><a href="about.html" class="">About Us</a><a href="contact.html" class="">Contact Us</a>
     </div>
   </header>
   <main>
@@ -87,7 +84,7 @@
         </div>
 
         <div class="cta-row">
-          <a href="tools.html" class="btn btn-red">Explore Tools &rarr;</a>
+          <a href="./tools.html" class="btn btn-red">Explore Tools &rarr;</a>
           <a href="#popular-categories" class="btn btn-outline">Browse Categories</a>
         </div>
 
@@ -114,15 +111,15 @@
             <span class="chrome-badge">50 LIVE</span>
           </div>
           <div class="metrics-3grid">
-            <a href="tools.html?cat=seo" class="mini-stat-card">
+            <a href="./tools.html?cat=seo" class="mini-stat-card">
               <div class="mini-stat-label">SEO Score</div>
               <div class="mini-stat-val">98/100</div>
             </a>
-            <a href="tools.html?cat=image" class="mini-stat-card">
+            <a href="./tools.html?cat=image" class="mini-stat-card">
               <div class="mini-stat-label">Image Opt</div>
               <div class="mini-stat-val" style="color:#DB212B;">-76%</div>
             </a>
-            <a href="tools.html?cat=ecommerce" class="mini-stat-card">
+            <a href="./tools.html?cat=ecommerce" class="mini-stat-card">
               <div class="mini-stat-label">Margin</div>
               <div class="mini-stat-val">+60%</div>
             </a>
@@ -145,8 +142,8 @@
   <section class="marquee-section" aria-label="SMART TECH Services Marquee">
     <div class="marquee-viewport">
       <div class="marquee-track">
-        <div class="marquee-group"><a href="tools.html?cat=seo" class="marquee-pill">&#128640; SEO Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="tools.html?cat=image" class="marquee-pill">&#128444;&#65039; Image Editing Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="tools.html?cat=ecommerce" class="marquee-pill">&#128722; E-commerce Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="tools.html?cat=ecommerce" class="marquee-pill">Shopify Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="tools.html?cat=webdev" class="marquee-pill">WordPress Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="tools.html?cat=marketing" class="marquee-pill">&#128200; Marketing Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="tools.html?cat=business" class="marquee-pill">&#128187; Business Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="tools.html?cat=extra" class="marquee-pill">&#128193; File Conversion Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="tools.html?cat=ai" class="marquee-pill">&#9889; Productivity Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="tools.html" class="marquee-pill">&#10024; Free Online Tools</a><span class="marquee-dot" aria-hidden="true"></span></div>
-        <div class="marquee-group"><a href="tools.html?cat=seo" class="marquee-pill">&#128640; SEO Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="tools.html?cat=image" class="marquee-pill">&#128444;&#65039; Image Editing Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="tools.html?cat=ecommerce" class="marquee-pill">&#128722; E-commerce Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="tools.html?cat=ecommerce" class="marquee-pill">Shopify Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="tools.html?cat=webdev" class="marquee-pill">WordPress Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="tools.html?cat=marketing" class="marquee-pill">&#128200; Marketing Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="tools.html?cat=business" class="marquee-pill">&#128187; Business Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="tools.html?cat=extra" class="marquee-pill">&#128193; File Conversion Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="tools.html?cat=ai" class="marquee-pill">&#9889; Productivity Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="tools.html" class="marquee-pill">&#10024; Free Online Tools</a><span class="marquee-dot" aria-hidden="true"></span></div>
+        <div class="marquee-group"><a href="./tools.html?cat=seo" class="marquee-pill">&#128640; SEO Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="./tools.html?cat=image" class="marquee-pill">&#128444;&#65039; Image Editing Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="./tools.html?cat=ecommerce" class="marquee-pill">&#128722; E-commerce Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="./tools.html?cat=ecommerce" class="marquee-pill">Shopify Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="./tools.html?cat=webdev" class="marquee-pill">WordPress Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="./tools.html?cat=marketing" class="marquee-pill">&#128200; Marketing Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="./tools.html?cat=business" class="marquee-pill">&#128187; Business Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="./tools.html?cat=extra" class="marquee-pill">&#128193; File Conversion Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="./tools.html?cat=ai" class="marquee-pill">&#9889; Productivity Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="./tools.html" class="marquee-pill">&#10024; Free Online Tools</a><span class="marquee-dot" aria-hidden="true"></span></div>
+        <div class="marquee-group"><a href="./tools.html?cat=seo" class="marquee-pill">&#128640; SEO Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="./tools.html?cat=image" class="marquee-pill">&#128444;&#65039; Image Editing Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="./tools.html?cat=ecommerce" class="marquee-pill">&#128722; E-commerce Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="./tools.html?cat=ecommerce" class="marquee-pill">Shopify Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="./tools.html?cat=webdev" class="marquee-pill">WordPress Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="./tools.html?cat=marketing" class="marquee-pill">&#128200; Marketing Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="./tools.html?cat=business" class="marquee-pill">&#128187; Business Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="./tools.html?cat=extra" class="marquee-pill">&#128193; File Conversion Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="./tools.html?cat=ai" class="marquee-pill">&#9889; Productivity Tools</a><span class="marquee-dot" aria-hidden="true"></span><a href="./tools.html" class="marquee-pill">&#10024; Free Online Tools</a><span class="marquee-dot" aria-hidden="true"></span></div>
       </div>
     </div>
   </section>
@@ -160,96 +157,96 @@
           <h2 class="section-title">Popular Categories</h2>
           <p class="section-sub">Explore 10 purpose-built tool suites with interactive utilities that run instantly inside your browser.</p>
         </div>
-        <a href="tools.html" class="btn btn-navy">Explore All Tools &rarr;</a>
+        <a href="./tools.html" class="btn btn-navy">Explore All Tools &rarr;</a>
       </div>
 
       <div class="grid-5">
         
-        <a href="tools.html" class="card">
+        <a href="./tools.html?cat=image" class="card">
           <div>
             <span class="card-count-badge">6 Tools</span>
-            <div class="cat-thumb"><img src="assets/images/categories/image-media.jpg" alt="Image &amp; Media Tools" /></div>
+            <div class="cat-thumb"><img src="./assets/images/categories/image-media.jpg" alt="Image &amp; Media Tools" /></div>
             <h3 class="card-title">Image &amp; Media Tools</h3>
             <p class="card-desc">Compression, Smart Resizing &amp; Format Conversion</p>
           </div>
           <div class="card-footer-link"><span>View Tools</span><span>&rarr;</span></div>
         </a>
-        <a href="tools.html" class="card">
+        <a href="./tools.html?cat=seo" class="card">
           <div>
             <span class="card-count-badge">6 Tools</span>
-            <div class="cat-thumb"><img src="assets/images/categories/seo-tools.jpg" alt="SEO Tools" /></div>
+            <div class="cat-thumb"><img src="./assets/images/categories/seo-tools.jpg" alt="SEO Tools" /></div>
             <h3 class="card-title">SEO Tools</h3>
             <p class="card-desc">Search Optimization, SERP Previews &amp; Indexing</p>
           </div>
           <div class="card-footer-link"><span>View Tools</span><span>&rarr;</span></div>
         </a>
-        <a href="tools.html" class="card">
+        <a href="./tools.html?cat=ecommerce" class="card">
           <div>
             <span class="card-count-badge">6 Tools</span>
-            <div class="cat-thumb"><img src="assets/images/categories/ecommerce-tools.jpg" alt="E-commerce Tools" /></div>
+            <div class="cat-thumb"><img src="./assets/images/categories/ecommerce-tools.jpg" alt="E-commerce Tools" /></div>
             <h3 class="card-title">E-commerce Tools</h3>
             <p class="card-desc">Profit Margins, Pricing, Tax &amp; ROAS Calculators</p>
           </div>
           <div class="card-footer-link"><span>View Tools</span><span>&rarr;</span></div>
         </a>
-        <a href="tools.html" class="card">
+        <a href="./tools.html?cat=ecommerce" class="card">
           <div>
             <span class="card-count-badge">7 Tools</span>
-            <div class="cat-thumb"><img src="assets/images/categories/shopify-tools.jpg" alt="Shopify Tools" /></div>
+            <div class="cat-thumb"><img src="./assets/images/categories/shopify-tools.jpg" alt="Shopify Tools" /></div>
             <h3 class="card-title">Shopify Tools</h3>
             <p class="card-desc">Merchant Pricing, Copywriting &amp; Store Profitability</p>
           </div>
           <div class="card-footer-link"><span>View Tools</span><span>&rarr;</span></div>
         </a>
-        <a href="tools.html" class="card">
+        <a href="./tools.html?cat=webdev" class="card">
           <div>
             <span class="card-count-badge">10 Tools</span>
-            <div class="cat-thumb"><img src="assets/images/categories/wordpress-tools.jpg" alt="WordPress Tools" /></div>
+            <div class="cat-thumb"><img src="./assets/images/categories/wordpress-tools.jpg" alt="WordPress Tools" /></div>
             <h3 class="card-title">WordPress Tools</h3>
             <p class="card-desc">Theme Code Formatting, Technical SEO &amp; Legal Pages</p>
           </div>
           <div class="card-footer-link"><span>View Tools</span><span>&rarr;</span></div>
         </a>
-        <a href="tools.html" class="card">
+        <a href="./tools.html?cat=marketing" class="card">
           <div>
             <span class="card-count-badge">7 Tools</span>
-            <div class="cat-thumb"><img src="assets/images/categories/digital-marketing.jpg" alt="Digital Marketing Tools" /></div>
+            <div class="cat-thumb"><img src="./assets/images/categories/digital-marketing.jpg" alt="Digital Marketing Tools" /></div>
             <h3 class="card-title">Digital Marketing Tools</h3>
             <p class="card-desc">Ad Copy, Email, Captions, Hashtags &amp; UTM Links</p>
           </div>
           <div class="card-footer-link"><span>View Tools</span><span>&rarr;</span></div>
         </a>
-        <a href="tools.html" class="card">
+        <a href="./tools.html?cat=ai" class="card">
           <div>
             <span class="card-count-badge">11 Tools</span>
-            <div class="cat-thumb"><img src="assets/images/categories/content-generators.jpg" alt="Content Generator Tools" /></div>
+            <div class="cat-thumb"><img src="./assets/images/categories/content-generators.jpg" alt="Content Generator Tools" /></div>
             <h3 class="card-title">Content Generator Tools</h3>
             <p class="card-desc">AI Writing, YouTube, Social Creators &amp; Summaries</p>
           </div>
           <div class="card-footer-link"><span>View Tools</span><span>&rarr;</span></div>
         </a>
-        <a href="tools.html" class="card">
+        <a href="./tools.html?cat=business" class="card">
           <div>
             <span class="card-count-badge">6 Tools</span>
-            <div class="cat-thumb"><img src="assets/images/categories/calculators.jpg" alt="Calculators" /></div>
+            <div class="cat-thumb"><img src="./assets/images/categories/calculators.jpg" alt="Calculators" /></div>
             <h3 class="card-title">Calculators</h3>
             <p class="card-desc">Financial, Tax, Margin, Shipping &amp; Percentage Math</p>
           </div>
           <div class="card-footer-link"><span>View Tools</span><span>&rarr;</span></div>
         </a>
-        <a href="tools.html" class="card">
+        <a href="./tools.html?cat=extra" class="card">
           <div>
             <span class="card-count-badge">10 Tools</span>
-            <div class="cat-thumb"><img src="assets/images/categories/file-conversion.jpg" alt="Data &amp; File Conversion" /></div>
+            <div class="cat-thumb"><img src="./assets/images/categories/file-conversion.jpg" alt="Data &amp; File Conversion" /></div>
             <h3 class="card-title">Data &amp; File Conversion</h3>
             <p class="card-desc">Image, Markdown, Base64 &amp; Structured Data Converters</p>
           </div>
           <div class="card-footer-link"><span>View Tools</span><span>&rarr;</span></div>
         </a>
-        <a href="tools.html" class="card">
+        <a href="./tools.html?cat=business" class="card">
           <div>
             <span class="card-count-badge">10 Tools</span>
-            <div class="cat-thumb"><img src="assets/images/categories/business-utilities.jpg" alt="Business Tools" /></div>
+            <div class="cat-thumb"><img src="./assets/images/categories/business-utilities.jpg" alt="Business Tools" /></div>
             <h3 class="card-title">Business Tools</h3>
             <p class="card-desc">Invoicing, Security, Writing Checks &amp; Utilities</p>
           </div>
@@ -268,12 +265,12 @@
           <h2 class="section-title">Popular Tools</h2>
           <p class="section-sub">Instant browser-based tools engineered for creators, marketers, developers, and e-commerce teams.</p>
         </div>
-        <a href="tools.html" class="btn btn-outline">Open All 50 Tools &rarr;</a>
+        <a href="./tools.html" class="btn btn-outline">Open All 50 Tools &rarr;</a>
       </div>
 
       <div class="grid-3">
         
-        <a href="tools.html?q=Meta%20Title%20Generator" class="card">
+        <a href="./tools.html?q=Meta%20Title%20Generator" class="card">
           <div>
             <span class="card-count-badge">SEO Tools</span>
             <h3 class="card-title" style="margin-top:12px;">Meta Title Generator</h3>
@@ -281,7 +278,7 @@
           </div>
           <div class="card-footer-link"><span>Open Tool</span><span>&rarr;</span></div>
         </a>
-        <a href="tools.html?q=Meta%20Description%20Generator" class="card">
+        <a href="./tools.html?q=Meta%20Description%20Generator" class="card">
           <div>
             <span class="card-count-badge">SEO Tools</span>
             <h3 class="card-title" style="margin-top:12px;">Meta Description Generator</h3>
@@ -289,7 +286,7 @@
           </div>
           <div class="card-footer-link"><span>Open Tool</span><span>&rarr;</span></div>
         </a>
-        <a href="tools.html?q=URL%20Slug%20Generator" class="card">
+        <a href="./tools.html?q=URL%20Slug%20Generator" class="card">
           <div>
             <span class="card-count-badge">SEO Tools</span>
             <h3 class="card-title" style="margin-top:12px;">URL Slug Generator</h3>
@@ -297,7 +294,7 @@
           </div>
           <div class="card-footer-link"><span>Open Tool</span><span>&rarr;</span></div>
         </a>
-        <a href="tools.html?q=Robots.txt%20Generator" class="card">
+        <a href="./tools.html?q=Robots.txt%20Generator" class="card">
           <div>
             <span class="card-count-badge">SEO Tools</span>
             <h3 class="card-title" style="margin-top:12px;">Robots.txt Generator</h3>
@@ -305,7 +302,7 @@
           </div>
           <div class="card-footer-link"><span>Open Tool</span><span>&rarr;</span></div>
         </a>
-        <a href="tools.html?q=XML%20Sitemap%20Generator" class="card">
+        <a href="./tools.html?q=XML%20Sitemap%20Generator" class="card">
           <div>
             <span class="card-count-badge">SEO Tools</span>
             <h3 class="card-title" style="margin-top:12px;">XML Sitemap Generator</h3>
@@ -313,7 +310,7 @@
           </div>
           <div class="card-footer-link"><span>Open Tool</span><span>&rarr;</span></div>
         </a>
-        <a href="tools.html?q=Keyword%20Density%20Checker" class="card">
+        <a href="./tools.html?q=Keyword%20Density%20Checker" class="card">
           <div>
             <span class="card-count-badge">SEO Tools</span>
             <h3 class="card-title" style="margin-top:12px;">Keyword Density Checker</h3>
@@ -362,7 +359,7 @@
   <section class="section-tint" id="about-smart-tech">
     <div class="container grid-2" style="align-items:center;">
       <div class="cat-thumb" style="margin:0;aspect-ratio:16/10;">
-        <img src="assets/images/about-collab.jpg" alt="SMART TECH Software House Team" />
+        <img src="./assets/images/about-collab.jpg" alt="SMART TECH Software House Team" />
       </div>
       <div>
         <span class="eyebrow-pill"><span class="dot-red"></span>About SMART TECH</span>
@@ -370,7 +367,7 @@
         <p class="card-desc" style="font-size:15px;margin-bottom:20px;">
           SMART TECH brings together reliable free online utilities and professional web engineering services in one clean workspace.
         </p>
-        <a href="about.html" class="btn btn-navy">Learn More About Us &rarr;</a>
+        <a href="./about.html" class="btn btn-navy">Learn More About Us &rarr;</a>
       </div>
     </div>
   </section>
@@ -412,7 +409,7 @@
           </span>
           <p class="footer-strip-text">Need a custom tool or technical support?</p>
         </div>
-        <a href="contact.html" class="btn btn-navy">
+        <a href="./contact.html" class="btn btn-navy">
           <span>Contact Us</span>
           <span aria-hidden="true">&rarr;</span>
         </a>
@@ -421,9 +418,8 @@
       <!-- 2. Main 4 Balanced Columns -->
       <div class="footer-grid">
         <div>
-          <a href="index.html" class="footer-logo" aria-label="SMART Tech Home">
-            <img src="assets/images/smart-tech-logo-transparent.png" alt="SMART Tech Software House" class="logo-light" />
-            <img src="assets/images/smart-tech-logo-dark.png" alt="SMART Tech Software House" class="logo-dark" />
+          <a href="./index.html" class="footer-logo" aria-label="SMART Tech Home">
+            <img src="./assets/images/smart-tech-logo-transparent.png" alt="SMART Tech Software House" data-brand-logo="true" />
           </a>
           <p class="footer-desc">
             SMART TECH is a free digital tools and web solutions platform built for e-commerce teams, SEO specialists, creators, and developers.
@@ -444,20 +440,20 @@
         <div>
           <h2 class="footer-heading"><span class="footer-dot"></span>Quick Links</h2>
           <ul class="footer-list">
-            <li><a href="index.html" class="footer-link">Home</a></li>
-            <li><a href="tools.html" class="footer-link">Tools</a></li>
-            <li><a href="services.html" class="footer-link">Services</a></li>
-            <li><a href="blog.html" class="footer-link">Blog</a></li>
-            <li><a href="about.html" class="footer-link">About Us</a></li>
-            <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+            <li><a href="./index.html" class="footer-link">Home</a></li>
+            <li><a href="./tools.html" class="footer-link">Tools</a></li>
+            <li><a href="./services.html" class="footer-link">Services</a></li>
+            <li><a href="./blog.html" class="footer-link">Blog</a></li>
+            <li><a href="./about.html" class="footer-link">About Us</a></li>
+            <li><a href="./contact.html" class="footer-link">Contact Us</a></li>
           </ul>
         </div>
 
         <div>
           <h2 class="footer-heading"><span class="footer-dot"></span>Tool Categories</h2>
           <ul class="footer-list">
-            <li><a href="tools.html?cat=image-media" class="footer-link">Image &amp; Media Tools <span class="st-count">(6)</span></a></li><li><a href="tools.html?cat=seo-tools" class="footer-link">SEO Tools <span class="st-count">(6)</span></a></li><li><a href="tools.html?cat=ecommerce-tools" class="footer-link">E-commerce Tools <span class="st-count">(6)</span></a></li><li><a href="tools.html?cat=shopify-tools" class="footer-link">Shopify Tools <span class="st-count">(7)</span></a></li><li><a href="tools.html?cat=wordpress-tools" class="footer-link">WordPress Tools <span class="st-count">(10)</span></a></li><li><a href="tools.html?cat=digital-marketing" class="footer-link">Digital Marketing Tools <span class="st-count">(7)</span></a></li>
-            <li><a href="tools.html" class="footer-link" style="font-weight:700;color:var(--text-navy);">View All 50 Tools <span style="color:#D62828;">&rarr;</span></a></li>
+            <li><a href="./tools.html?cat=image" class="footer-link">Image &amp; Media Tools <span class="st-count">(6)</span></a></li><li><a href="./tools.html?cat=seo" class="footer-link">SEO Tools <span class="st-count">(6)</span></a></li><li><a href="./tools.html?cat=ecommerce" class="footer-link">E-commerce Tools <span class="st-count">(6)</span></a></li><li><a href="./tools.html?cat=ecommerce" class="footer-link">Shopify Tools <span class="st-count">(7)</span></a></li><li><a href="./tools.html?cat=webdev" class="footer-link">WordPress Tools <span class="st-count">(10)</span></a></li><li><a href="./tools.html?cat=marketing" class="footer-link">Digital Marketing Tools <span class="st-count">(7)</span></a></li>
+            <li><a href="./tools.html" class="footer-link" style="font-weight:700;color:var(--text-navy);">View All 50 Tools <span style="color:#D62828;">&rarr;</span></a></li>
           </ul>
         </div>
 
@@ -476,9 +472,9 @@
             <span>100 Tech Plaza, Suite 400, San Francisco, CA 94107, USA</span>
           </div>
           <ul class="footer-list footer-support-sub">
-            <li><a href="index.html#how-it-works" class="footer-link"><svg class="gold-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="m4.93 4.93 4.24 4.24"/><path d="m14.83 9.17 4.24-4.24"/><path d="m14.83 14.83 4.24 4.24"/><path d="m9.17 14.83-4.24 4.24"/></svg>Help Center</a></li>
-            <li><a href="index.html#faq" class="footer-link"><svg class="gold-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>FAQ</a></li>
-            <li><a href="contact.html" class="footer-link"><svg class="gold-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg>Report a Problem</a></li>
+            <li><a href="./index.html#how-it-works" class="footer-link"><svg class="gold-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="m4.93 4.93 4.24 4.24"/><path d="m14.83 9.17 4.24-4.24"/><path d="m14.83 14.83 4.24 4.24"/><path d="m9.17 14.83-4.24 4.24"/></svg>Help Center</a></li>
+            <li><a href="./index.html#faq" class="footer-link"><svg class="gold-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>FAQ</a></li>
+            <li><a href="./contact.html" class="footer-link"><svg class="gold-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg>Report a Problem</a></li>
           </ul>
         </div>
       </div>
@@ -487,13 +483,13 @@
       <div class="footer-bottom">
         <p style="margin:0;">&copy; 2026 SMART TECH Platform. All rights reserved.</p>
         <nav class="footer-legal" aria-label="Legal and Company Links">
-          <a href="privacy-policy.html" class="footer-link" style="font-size:12px;">Privacy Policy</a>
-          <a href="terms.html" class="footer-link" style="font-size:12px;">Terms of Service</a>
-          <a href="disclaimer.html" class="footer-link" style="font-size:12px;">Disclaimer</a>
+          <a href="./privacy-policy.html" class="footer-link" style="font-size:12px;">Privacy Policy</a>
+          <a href="./terms.html" class="footer-link" style="font-size:12px;">Terms of Service</a>
+          <a href="./disclaimer.html" class="footer-link" style="font-size:12px;">Disclaimer</a>
         </nav>
       </div>
     </div>
   </footer>
-  <script src="assets/js/main.js"></script>
+  <script src="./assets/js/main.js"></script>
 </body>
 </html>
